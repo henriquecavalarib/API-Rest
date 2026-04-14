@@ -1,0 +1,46 @@
+{
+	"info": {
+		"name": "Library API Tests",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Books",
+			"request": {
+				"method": "GET",
+				"url": "http://localhost:3000/api/books"
+			}
+		},
+		{
+			"name": "Create Book",
+			"request": {
+				"method": "POST",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Cem Anos de Solidão\",\n    \"author\": \"Gabriel García Márquez\",\n    \"year\": 1967,\n    \"genre\": \"Realismo Mágico\"\n}"
+				},
+				"url": "http://localhost:3000/api/books"
+			}
+		},
+		{
+			"name": "Update Book",
+			"request": {
+				"method": "PUT",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"1984 - Edição Especial\",\n    \"author\": \"George Orwell\",\n    \"year\": 1949,\n    \"genre\": \"Distopia\"\n}"
+				},
+				"url": "http://localhost:3000/api/books/2"
+			}
+		},
+		{
+			"name": "Delete Book",
+			"request": {
+				"method": "DELETE",
+				"url": "http://localhost:3000/api/books/1"
+			}
+		}
+	]
+}
