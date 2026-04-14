@@ -1,0 +1,25 @@
+{
+  "name": "api-rest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henriquecavalarib/API-Rest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/henriquecavalarib/API-Rest/issues"
+  },
+  "homepage": "https://github.com/henriquecavalarib/API-Rest#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "joi": "^18.1.2"
+  }
+}
